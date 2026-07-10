@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+datasets/
+drive_downloads/
+label_studio_data/
+*.onnx

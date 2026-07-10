@@ -1,0 +1,4 @@
+timestamp,alerts,score,state,snapshot,phone_call_secs,phone_call_cnt,phone_use_secs,phone_use_cnt,head_turn_secs,head_turn_cnt,head_down_secs,head_down_cnt,eye_rub_secs,eye_rub_cnt,one_hand_secs,one_hand_cnt,two_hands_secs,two_hands_cnt,hands_obj_secs,hands_obj_cnt,no_seatbelt_secs,no_seatbelt_cnt,smoking_secs,smoking_cnt
+20260701_080000,no_seatbelt,72.5,ALERT,20260701_080000_no_seatbelt.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.2,1,0,0
+20260701_081500,smoking,65.0,ALERT,20260701_081500_smoking.jpg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.1,1
+20260701_083000,head_turn,40.0,WARN,20260701_083000_head_turn.jpg,0,0,0,0,2.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
